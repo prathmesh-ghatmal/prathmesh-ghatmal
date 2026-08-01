@@ -1,13 +1,13 @@
 # Hi there! I'm Prathmesh Ghatmal 👋
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://skilli.in"><b>skilli.in (Portfolio)</b></a> •
   <a href="https://www.linkedin.com/in/prathmesh-ghatmal-610a66340/"><b>LinkedIn</b></a> •
   <a href="mailto:prathmeshghatmal23@gmail.com"><b>Email</b></a> •
   <a href="https://github.com/prathmesh-ghatmal"><b>GitHub</b></a>
-</p>
+</p> -->
 
----
+
 
 ## 🛠️ Tech Stack
 
