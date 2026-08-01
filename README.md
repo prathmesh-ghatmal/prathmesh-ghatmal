@@ -9,20 +9,6 @@
 
 ---
 
-### 🚀 Founder & Founding Software Engineer @ [Skilli](https://skilli.in)
-Product-focused Software Engineer specializing in building scalable Flutter, web, backend, cloud, and AI systems from architecture to production. I lead engineering teams, architect modern digital platforms, and collaborate with startups and businesses to automate operations and build high-performance products.
-
----
-
-## 👨‍💻 About Me
-
-- 💡 **Current Focus:** Leading engineering teams and building technology products for the education ecosystem.
-- 🎓 **Education:** Master of Computer Applications (MCA) from MES IMCC Pune (9.77 CGPA) | 2nd Rank in Batch.
-- 🏆 **Hackathons:** Google Developer Groups (GDG) Innovyuh Hackathon (2nd Place) & Navonmesh National Hackathon (Appreciation Award for Team Leadership).
-- 💬 **Ask me about:** Flutter/Dart cross-platform development, Node.js/Python backend architectures, Cloud deployments (AWS/Azure), and AI-driven automation.
-
----
-
 ## 🛠️ Tech Stack
 
 ### 💻 Languages & Frameworks
@@ -66,6 +52,20 @@ Product-focused Software Engineer specializing in building scalable Flutter, web
 ### 🤖 AI & Automation
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
 `Prompt Engineering` · `RAG` · `LLM Integration` · `AI Workflow Automation`
+
+---
+
+### 🚀 Founder & Founding Software Engineer @ [Skilli](https://skilli.in)
+Product-focused Software Engineer specializing in building scalable Flutter, web, backend, cloud, and AI systems from architecture to production. I lead engineering teams, architect modern digital platforms, and collaborate with startups and businesses to automate operations and build high-performance products.
+
+---
+
+## 👨‍💻 About Me
+
+- 💡 **Current Focus:** Leading engineering teams and building technology products for the education ecosystem.
+- 🎓 **Education:** Master of Computer Applications (MCA) from MES IMCC Pune (9.77 CGPA) | 2nd Rank in Batch.
+- 🏆 **Hackathons:** Google Developer Groups (GDG) Innovyuh Hackathon (2nd Place) & Navonmesh National Hackathon (Appreciation Award for Team Leadership).
+- 💬 **Ask me about:** Flutter/Dart cross-platform development, Node.js/Python backend architectures, Cloud deployments (AWS/Azure), and AI-driven automation.
 
 ---
 
