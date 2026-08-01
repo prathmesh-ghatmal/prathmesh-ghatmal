@@ -91,15 +91,15 @@ Product-focused Software Engineer specializing in building scalable Flutter, web
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prathmesh-ghatmal&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Prathmesh's GitHub Stats" height="160" />
+<!-- <p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=prathmesh-ghatmal&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Prathmesh's GitHub Stats" height="160" /> -->
   &nbsp;&nbsp;
   <img src="https://streak-stats.demolab.com/?user=prathmesh-ghatmal&theme=radical&hide_border=true" alt="Prathmesh's GitHub Streak" height="160" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prathmesh-ghatmal&layout=compact&theme=radical&hide_border=true&langs_count=6" alt="Prathmesh's Top Languages" height="150" />
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=prathmesh-ghatmal&theme=radical&bg_color=141527&color=fe428e&line=fe428e&point=f8a1d1&area=true&hide_border=true" alt="Prathmesh's Contribution Graph" width="100%" />
